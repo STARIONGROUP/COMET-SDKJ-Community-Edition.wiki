@@ -11,7 +11,7 @@ GitHub is used for the following
 ## IDE
 
 There is no limitation on a type of IDE to use and you can use whatever you are the most comfortable with. We would like to provide links to three main IDEs that are heavily used in Java world:
-  - [Eclipse IDE for Java Developers](Eclipse IDE for Java Developers)
+  - [Eclipse IDE for Java Developers](https://www.eclipse.org/downloads/packages/)
   - [Apache NetBeans](https://netbeans.apache.org/download/index.html)
   - [IntelliJ IDEA](https://www.jetbrains.com/idea/download)
 
