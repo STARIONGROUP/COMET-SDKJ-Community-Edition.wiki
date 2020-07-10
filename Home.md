@@ -39,8 +39,8 @@ To create an Ecore implementation of the ECSS-E-TM-10-25 Annex A, you can use [[
 3. Delete the README.txt file
 4. Delete the model that was created when the project was initialized
 
-EMF Project creation recipe
-1. To transform UML Model project into EMF Project in Papyrus perform the following operation:
+To transform UML Model project into EMF Project in Papyrus perform the following operation: 
+1. In Papyrus create a new Eclipse Modelling Framework project with following steps
    * Select from the File Menu Bar: New > Other. A dialog Select a wizard is opened
    * From the Eclipse Modeling Framework folder select the EMF Project option and click Next. A dialog New EMF Project is opened
    * Provide name of the project and choose location of the files. If you want to use default location skip this step and click Next. A dialog Select a 
