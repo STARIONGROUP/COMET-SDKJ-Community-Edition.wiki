@@ -28,11 +28,18 @@ EMF Project creation recipe
 The following steps describe how the previously mentioned Eclipse UML version 3 ECCSS-E-TM-10-25 Annex A was imported into Papyrus and shared on the Git repository
 1. Start Papyrus and create a new Papyrus project of type UML, provide the name CDP4
 2. Right-mouse click on the CDP4 project in the Papyrus project explorer and select import
-## A dialog is opened, fro the General folder select the File System option and click Next
-B. A dialog is presented that allows to browse to the files that need to be imported. Files provided with the ECSS_E_TM_10_25-Annex-A-v2.4.1-Export-UML-Eclipse_v3 need to be selected. Click Finish to import the files 8 selected files.
-C. In order to transform the imported files into proper models perform the following operation:
-* right mouse click on the ECSS_E_TM_10_25.uml file and select: New > Papyrus Model. Select the UML option and click finish. Answer Ok to the Do you want to kake these referenced library model files writeable? question.
-* right mouse click on the ECSS_Profile.profile.uml file and select: New > Papyrus Model. Select the Profile option and click finish. Answer Ok to the Do you want to kake these referenced library model files writeable? question. (repeat these steps for the UML_Standard_Profile.MagicDraw_Profile.profile, UML_Standard_Profile.StandardProfileL2.profile, UML_Standard_Profile.StandardProfileL3.profile, UML_Standard_Profile.Validation_Profile.profile files)
+   1. A dialog is opened, fro the General folder select the File System option and click Next
+   2. A dialog is presented that allows to browse to the files that need to be imported. Files provided with the ECSS_E_TM_10_25-Annex-A-v2.4.1-Export- 
+   UML-Eclipse_v3 need to be selected. Click Finish to import the files 8 selected files.
+   3. In order to transform the imported files into proper models perform the following operation:
+      * right mouse click on the ECSS_E_TM_10_25.uml file and select: New > Papyrus Model. Select the UML option and click finish. Answer Ok to the Do 
+      you want to kake these referenced library model files writeable? question.
+      * right mouse click on the ECSS_Profile.profile.uml file and select: New > Papyrus Model. Select the Profile option and click finish. Answer Ok to 
+      the Do you want to kake these referenced library model files writeable? question. (repeat these steps for the 
+      UML_Standard_Profile.MagicDraw_Profile.profile, 
+      UML_Standard_Profile.StandardProfileL2.profile, 
+      UML_Standard_Profile.StandardProfileL3.profile, 
+      UML_Standard_Profile.Validation_Profile.profile files)
 3. Delete the README.txt file
 4. Delete the model that was created when the project was initialized
 
