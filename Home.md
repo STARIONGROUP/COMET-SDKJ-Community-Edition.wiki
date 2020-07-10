@@ -23,7 +23,7 @@ The CDP4-SDKJ is an implementation of the [[CDP4 Data Model]] which extends the 
 
 ### Ecore implementation of the ECSS-E-TM-10-25A
 
-The following steps describe how the previously mentioned Eclipse UML version 3 ECCSS-E-TM-10-25 Annex A was imported into Papyrus and shared on the Git repository
+To create an Ecore implementation of the ECSS-E-TM-10-25 Annex A, you can import [[CDP4 Data Model]] shared on the Git repository into Papyrus and perform the following operation:
 1. Start Papyrus and create a new Papyrus project of type UML, provide the name CDP4
 2. Right-mouse click on the CDP4 project in the Papyrus project explorer and select import
    * A dialog is opened, fro the General folder select the File System option and click Next
