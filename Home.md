@@ -26,7 +26,7 @@ The CDP4-SDKJ is an implementation of the [[CDP4 Data Model]] which extends the 
 To create an Ecore implementation of the ECSS-E-TM-10-25 Annex A, you can use [[CDP4 Data Model]]. Import model into [[Papyrus Software|https://www.eclipse.org/papyrus/download.html]] and perform the following operation:
 1. Start Papyrus and create a new Papyrus project of type UML, provide the name CDP4
 2. Right-mouse click on the CDP4 project in the Papyrus project explorer and select import
-   * A dialog is opened, fro the General folder select the File System option and click Next
+   * A dialog is opened, from the General folder select the File System option and click Next
    * A dialog is presented that allows to browse to the files that need to be imported. All files provided with the ECSS_E_TM_10_25-Annex-A need to be 
      selected. Click Finish to import the 8 selected files.
    *  In order to transform the imported files into proper models perform the following operation:     
