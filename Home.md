@@ -97,6 +97,7 @@ Travis is used to build and test the CDP4-SDKJ
 * [[RHEA Group|https://www.rheagroup.com/cdp]]
 * [[ECSS-E-TM-10-25 on Wikipedia|https://en.wikipedia.org/wiki/ECSS-E-TM-10-25A]]
 * [[ESA CDF|http://www.esa.int/Our_Activities/Space_Engineering_Technology/CDF]]
+* [[Papyrus Software|https://www.eclipse.org/papyrus/download.html]]
 ***
 
 ***
