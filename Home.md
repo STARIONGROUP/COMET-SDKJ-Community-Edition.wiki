@@ -28,7 +28,7 @@ To create an Ecore implementation of the ECSS-E-TM-10-25 Annex A, you can use [[
 2. Right-mouse click on the CDP4 project in the Papyrus project explorer and select import
    * A dialog is opened, fro the General folder select the File System option and click Next
    * A dialog is presented that allows to browse to the files that need to be imported. Files provided with the ECSS_E_TM_10_25-Annex-A-v2.4.1-Export- 
-     UML-Eclipse_v3 need to be selected. Click Finish to import the files 8 selected files.
+     UML-Eclipse_v3 need to be selected. Click Finish to import the 8 selected files.
    *  In order to transform the imported files into proper models perform the following operation:     
       * right mouse click on the ECSS_E_TM_10_25.uml file and select: New > Papyrus Model. Select the UML option and click finish. Answer Ok to the Do 
         you want to kake these referenced library model files writeable? question.
