@@ -1,15 +1,17 @@
-## CDP4-SDKJ
+> COMET is the new name for what was previously called the CDP4. We are transitioning the applications and software libraries. The code and documentation will still refer to CDP4 in a number of places while we are updating.
+
+## COMET-SDKJ
 1. [[Home]]
 1. [[Documentation]] Overview
 1. [[Developers Experience|Developers-Experience]]
 1. [[Quick Start]]
 1. [[Roadmap]]
 
-## CDP4 Data Model
-1. [[The Data Model|CDP4-Data-Model]]
-   - [[Introduction|CDP4-Data-Model#Introduction]]
-   - [[Containment|CDP4-Data-Model#Containment]]
-   - [[Annex-A Extensions|CDP4-Data-Model#ECSS-E-TM-10-25A-Annex-A Extensions]]
+## COMET Data Model
+1. [[The Data Model|COMET-Data-Model]]
+   - [[Introduction|COMET-Data-Model#Introduction]]
+   - [[Containment|COMET-Data-Model#Containment]]
+   - [[Annex-A Extensions|COMET-Data-Model#ECSS-E-TM-10-25A-Annex-A Extensions]]
 1. [[Code Generation]]
 1. [[Reference Manual]]
 
